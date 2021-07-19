@@ -31,7 +31,7 @@ Datasets with this extra field will store data gathered from filling the questio
 
 To allow CKAN to build and list questionnaires, a new dataset must be created with this extra field. Consequently, the resources within this type of dataset will be rendered, listed, and ready to be filled.
 
-_To see how to create and manage datasets, click [here](Create Datasets)_
+_To see how to create and manage datasets, click [here](Datasets)_
 
 At this point, the organization and datasets are already created and ready to store data. Data in CKAN is comprehended as a resource.
 Each resource, that's always associated with a dataset, defines the data's type and provides the tools to visualize the data (having permission for that) and export it.
