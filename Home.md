@@ -17,7 +17,7 @@ First, to be able to use the extension, it must be installed into the CKAN insta
 
 Having the extension installed, by opening the CKAN, it's possible to check that the main screen has a different structure already. A new component is added to list all the available questionnaires, depending on the user and privacy (check the following image). 
 
-![text](ckanext/citiesQuest/public/list_quests_empty.png)
+[[https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/list_quests_empty.png|Empty questionnaire list]]
 
 As no organization has been created yet, no questionnaires have been created, which gives an empty list. So, the first thing to do is to [create an organization](Create an organization).
 
@@ -78,6 +78,10 @@ The next steps show the correct workflow to create questionnaires:
 
 9. In CKAN, an example JSON file is provided that contains SurveyJS generated data and that can be imported into the website and then changed to the creators’ requirements.
 
+Having the questionnaires created, the questionnaire's list on the main page will list them to the users that have permission to fill them.
+
+![List questionnaires](https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/list_quests.png)
+
 Examples
 --------
 The following examples are two questionnaires that were already tested and collect crucial data regarding public initiatives and the incident's report.
@@ -85,13 +89,14 @@ The following examples are two questionnaires that were already tested and colle
 ### Public Initiative
 [Public Initiative Json](ckanext/citiesQuest/public/OMSI_user_report_incident.json)
 
+
 In this example, it's provided a form only with two questions regarding the user's opinion about the initiative, briefly explained on the initial page and at the beginning of the form, and an open text for the user to write what he desires. Important to mention that the first one is mandatory and the second isn't.
 
-![Public Initiative Form](ckanext/citiesQuest/public/wiki/public_initiative_omsi.png)
+![Public Initiative Form](https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/incident_report_omsi.png)
 
 After some responses, its visualization in CKAN is the following:
 
-![Public Initiative Form](ckanext/citiesQuest/public/wiki/public_initiative_response.png)
+![Public Initiative Form](https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/incident_report_response.png)
 
 ### Incident Report
 [Incident Report Json](ckanext/citiesQuest/public/OMSI_user_report_incident.json)
@@ -103,10 +108,10 @@ To collect crucial data from this report, all the available question's types are
 
 It contains both mandatory questions and not, and input verification.
 
-![Incident Report Form](ckanext/citiesQuest/public/wiki/incident_report_omsi.png)
+![Incident Report Form](https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/public_initiative_omsi.png)
 
 After some responses, its visualization in CKAN is the following:
 
-![Incident Report Responses](ckanext/citiesQuest/public/wiki/incident_report_response.png)
+![Incident Report Responses](https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/public_initiative_response.png)
 
 _Note: All the responses can be exported in several formats (JSON, CSV, TSV, and XML)_
