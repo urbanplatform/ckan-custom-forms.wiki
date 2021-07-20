@@ -22,6 +22,14 @@ In the last part of the form, there is the 'Custom Fields'. Here, the user must 
 
 [[https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/part_datasets.png|Custom Fields in Dataset creation]]
 
-Note: If the dataset is private, only the users from the same organization will have access to it. This security layer can be done on the resource's levels as well.
+_Note: If the dataset is private, only the users from the same organization will have access to it. This security layer can be done on the resource's levels as well._
 
-Right after the dataset creation, the platform asks for the inclusion of, at least, one resource in the dataset.
+Right after the dataset creation, the platform asks for the inclusion of, at least, one resource in the dataset. By using the 'Upload' button, choose one JSON file with the correct structure for templating, and upload it. The following image is an example of how the form is after uploading a file and change the name.
+
+[[https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/create_resource.png|Create resource]]
+
+The name must be unique and the description is not mandatory. The 'Format' field does not need to be filled because CKAN automatically recognizes the file format and attributes it.
+
+Now, just click on 'Add' button, and the resource is created.
+
+**_On the left side of the form, there is a small guide. There, it's possible to download a PDF file and a JSON file. The first one contains all the steps to the questionnaire creation in SurveyJS. At the end of the guide is the JSON file that can be downloaded and imported to SurveyJS as a default example, which should be adjusted regarding the user's needs._**
