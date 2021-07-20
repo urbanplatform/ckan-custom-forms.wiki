@@ -1,21 +1,27 @@
 # Description
 
-Datasets are units where the data is published [3]. Each dataset can have one or more resources with different types of data (e.g. a dataset about air quality observations in a city can have two spreadsheets as different resources for two different years).  In order to differentiate each dataset, CKAN provides a specific dataset’s field ‘extras’. In the dataset’s creation and edit pages, the platform presents a set of key/value ‘Custom Fields’ where the admin can define whatever he wants. In our case, we have three types of keys:
+Datasets are units where the data is published. As explained in 'Home Page', there are two types of keys that the extension understands and knows what to do with them:
 
 * is_data_store: has the purpose of defining a dataset as a datastore to the questionnaires’ responses;
 
 * is_templating: has the purpose of defining a dataset as a survey datastore.
 
-_Note: when creating new datasets, do not forget to add the key and its value into 'Custom Field' input. You only need to fill one for each dataset._
+# Create Dataset
 
-### **is_data_store**
-Datasets with this extra field will store data gathered from filling the questionnaires that were provided. Each questionnaire response is associated with a record and can be visualized by entering the resource and searching by id, username, questions or answers. All the resources can be automatically created, depending on the name of the questionnaire that it is associated with. In the following image, it is possible to see an example of a record and all the data recorded.
-Figure 2 - Record of the data of one filled questionnaire
+To create a dataset, first, the user must have at least one organization and permission to do so. If so, the user has two possible paths:
+  * Go to the organization's page, click in the organization where he wants to add it, and then click on the button 'Add dataset';
 
-_Note: username and all the questions and corresponding answers are stored_
+  * Go directly to the dataset's page, where the button 'Add dataset' is available. The organization is posteriorly chosen in the form.
 
-### **is_templating**
-In order to allow CKAN to list questionnaires, a new dataset must be created with this extra field. Consequently, the resources within this type of dataset are associated with the questionnaires’ rendering.
 
-For instance, if a user wants to add a new questionnaire for a certain community, it is mandatory to create a new resource in a dataset for 'templating'. Only then, a JSON file with the structure of the questionnaire can be uploaded to that resource (to be processed by the extension). 
+[[https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/add_dataset_btn.png|Add dataset button]]
 
+After being redirected to the dataset's creation page, the rendered form can be normally filled with the information wanted by the user. Remember that the name of the dataset must be unique, or the platform will alert the user, and the dataset will not be created.
+
+In the last part of the form, there is the 'Custom Fields'. Here, the user must define the dataset's type by choosing one of the available types listed in the helping section (left side of the form). If the user creates the dataset without any custom field, the extension will ignore it. The following image shows the creation of a 'templating' dataset.
+
+[[https://github.com/urbanplatform/ckan-custom-forms/blob/development/ckanext/citiesQuest/public/wiki/part_datasets.png|Custom Fields in Dataset creation]]
+
+Note: If the dataset is private, only the users from the same organization will have access to it. This security layer can be done on the resource's levels as well.
+
+Right after the dataset creation, the platform asks for the inclusion of, at least, one resource in the dataset.
